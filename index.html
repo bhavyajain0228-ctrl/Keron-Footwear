@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keron Footwear | Sneakers, sandals & comfort wear – ask on WhatsApp</title>
+  <meta name="description" content="Keron Footwear, run by Rajinder Kumar. Browse footwear and message the shop on WhatsApp for availability, sizes and prices.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- LOGO: replace assets/logo.png with your own file (same name). PHOTOS: replace files in assets/ the same way. -->
+<div id="loader" aria-hidden="true"><img src="assets/logo.png" alt="" width="150"><b id="count">0</b></div>
+<div class="cur" id="curtain" aria-hidden="true"><img src="assets/logo.png" alt="" width="150"></div>
+<div class="ring" id="ring" aria-hidden="true"></div>
+<div class="progress" id="progress"></div>
+
+<header class="site-header">
+  <a href="#home" class="brand" aria-label="Keron Footwear home"><img src="assets/logo.png" alt="Keron logo" width="52" height="42"></a>
+  <nav id="nav" class="nav" aria-label="Main"><a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn mag" data-wa="general" href="#">Chat on WhatsApp</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="blob" data-speed="-.08"></div>
+  <div class="hero-copy">
+    <p class="kick" data-split>Keron Footwear · Owner Rajinder Kumar</p>
+    <h1><span class="ln" data-split>Footwear</span><span class="ln out" data-split>that fits</span><span class="ln" data-split>you.</span></h1>
+    <p class="lede" data-split>Sneakers, sandals and comfort wear from Campus, Asian and Aqualite. Message the shop to check sizes and stock.</p>
+    <div class="row"><a class="btn mag" data-wa="general" href="#">Ask on WhatsApp</a><a class="btn ghost mag" href="#collection">See the collection</a></div>
+  </div>
+  <div class="stage">
+    <div class="frames" id="frames">
+      <figure class="fr on" data-wa="Everyday Sneakers" data-cap="Sneakers & running shoes"><img src="assets/hs1.jpg" alt="Sneakers on the Keron shelf"></figure>
+      <figure class="fr" data-wa="Sandals & Daily Wear" data-cap="Sandals, slides & chappals"><img src="assets/hs2.jpg" alt="Sandals on the Keron shelf"></figure>
+      <figure class="fr" data-wa="Aqualite comfort footwear" data-cap="Aqualite comfort, har kadam pe"><img src="assets/comfort.jpg" alt="Aqualite comfort display"></figure>
+      <figure class="fr" data-wa="general" data-cap="Visit the shop"><img src="assets/hero.jpg" alt="Keron Footwear shop shelves"></figure>
+    </div>
+    <a class="badge" data-wa="general" href="#" aria-label="Ask on WhatsApp"><svg viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#c" textLength="285" lengthAdjust="spacing">ASK ON WHATSAPP • ASK ON WHATSAPP • </textPath></text></svg><i>↗</i></a>
+  </div>
+  <ol class="idx" id="idx" aria-label="Slides"></ol>
+  <div class="strip"><p id="cap">Sneakers &amp; running shoes</p><a class="more" id="more" data-wa="Everyday Sneakers" href="#">Ask about this pair</a></div>
+</section>
+
+<section id="collection" class="section">
+  <div class="wrap">
+    <h2 class="big" data-split>The collection</h2>
+    <p class="sub" data-r>Tap a category. WhatsApp opens with your message already written.</p>
+    <div class="grid">
+      <article class="card" data-r><div class="ph"><img src="assets/sneakers.jpg" alt="Sneakers" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Everyday Sneakers</h3><p>Light, cushioned pairs for work, college and long days.</p><a class="btn sm mag" data-wa="Everyday Sneakers" href="#">Inquire on WhatsApp</a></div></article>
+      <article class="card" data-r><div class="ph"><img src="assets/sports.jpg" alt="Sports shoes" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Sports &amp; Running</h3><p>Grip, support and bounce for gym, runs and the ground.</p><a class="btn sm mag" data-wa="Sports & Active Footwear" href="#">Inquire on WhatsApp</a></div></article>
+      <article class="card" data-r><div class="ph"><img src="assets/sandals.jpg" alt="Sandals" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Sandals &amp; Chappals</h3><p>Flats, slides and daily wear in every colour.</p><a class="btn sm mag" data-wa="Sandals & Daily Wear" href="#">Inquire on WhatsApp</a></div></article>
+      <article class="card" data-r><div class="ph"><img src="assets/festive.jpg" alt="Festive sandals" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Festive &amp; Special</h3><p>Embellished pairs for weddings and festivals.</p><a class="btn sm mag" data-wa="Festive / Special Pairs" href="#">Inquire on WhatsApp</a></div></article>
+      <article class="card" data-r><div class="ph"><img src="assets/comfort2.jpg" alt="Aqualite flip-flops" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Aqualite Comfort</h3><p>Light flip-flops with no toe-grab and an engineered mould.</p><a class="btn sm mag" data-wa="Aqualite comfort footwear" href="#">Inquire on WhatsApp</a></div></article>
+      
+      <article class="card" data-r><div class="ph"><img src="assets/slipons.jpg" alt="Slip-on slides" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Slip-Ons &amp; Slides</h3><p>Bows, stones and soft straps. Easy to slip on for any day.</p><a class="btn sm mag" data-wa="Slip-Ons & Slides" href="#">Inquire on WhatsApp</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="brands" aria-hidden="true"><div class="track" id="track"><span>Campus</span><span>Asian</span><span>Aqualite</span><span>Keron</span><span>Campus</span><span>Asian</span><span>Aqualite</span><span>Keron</span></div></section>
+
+<section id="about" class="section">
+  <div class="wrap">
+    <p class="fill" id="fill">Rajinder Kumar fits every pair himself. Tell us your size, your budget and where you'll wear them, and we'll tell you honestly what works. No cart, no checkout, just a message.</p>
+    <ul class="points">
+      <li data-r><h3>Personal service</h3><p>The owner answers every inquiry himself.</p></li>
+      <li data-r><h3>Honest sizing</h3><p>We say what fits and what doesn't.</p></li>
+      <li data-r><h3>Daily &amp; occasion</h3><p>Chappals to wedding sandals, for the whole family.</p></li>
+      <li data-r><h3>Ask, then visit</h3><p>Confirm stock and price on WhatsApp, then pick up at the shop.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="section dark">
+  <div class="wrap contact">
+    <div>
+      <h2 class="huge" data-split>Say hello</h2>
+      <dl class="info" data-r>
+        <div><dt>Owner</dt><dd>Rajinder Kumar</dd></div>
+        <div><dt>WhatsApp / Phone</dt><dd><a href="tel:+919868143139">+91 98681 43139</a> <button class="copy" id="copy" type="button">Copy number</button></dd></div>
+        <div><dt>Location</dt><dd><a href="https://share.google/tp40Z9KmdFMfUx0YQ" target="_blank" rel="noopener">Open on Google Maps</a></dd></div>
+      </dl>
+      <div class="row"><a class="btn mag" data-wa="general" href="#">Chat on WhatsApp</a><a class="btn ghost light mag" href="tel:+919868143139">Call the shop</a></div>
+    </div>
+    <form class="builder" id="builder" data-r>
+      <h3>Build your message</h3>
+      <fieldset><legend>Style</legend><div class="chips" id="styles"></div></fieldset>
+      <fieldset><legend>Size (UK/India)</legend><div class="chips" id="sizes"></div></fieldset>
+      <label>Note<textarea id="f-note" rows="2" placeholder="Colour, budget, brand, when you'd visit"></textarea></label>
+      <p class="bubble" id="preview" aria-live="polite"></p>
+      <button class="btn mag" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <div><strong>Keron Footwear</strong><br>Owner: Rajinder Kumar</div>
+    <nav aria-label="Footer"><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div><a href="https://wa.me/919868143139" target="_blank" rel="noopener">+91 98681 43139</a><br><a href="https://share.google/tp40Z9KmdFMfUx0YQ" target="_blank" rel="noopener">Google listing</a></div>
+  </div>
+  <div class="mega" aria-hidden="true">KERON</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
